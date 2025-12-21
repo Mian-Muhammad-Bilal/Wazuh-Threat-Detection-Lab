@@ -1,0 +1,20 @@
+<group name="custom_rules,">
+  <rule id="100002" level="10">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.image">whoami.exe</field>
+    <description>SUSPICIOUS: 'whoami' command executed. Potential Reconnaissance.</description>
+    <mitre>
+      <id>T1033</id>
+    </mitre>
+  </rule>
+
+  <rule id="100003" level="15">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.image">vssadmin.exe</field>
+    <field name="win.eventdata.commandLine">delete shadows</field>
+    <description>CRITICAL: Ransomware behavior detected! vssadmin used to delete backups.</description>
+    <mitre>
+      <id>T1490</id>
+    </mitre>
+  </rule>
+</group>
