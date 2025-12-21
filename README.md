@@ -31,7 +31,7 @@ Detects `vssadmin.exe` attempting to delete shadow copies, a common precursor to
     <if_sid>61603</if_sid>
     <field name="win.eventdata.image">vssadmin.exe</field>
     <field name="win.eventdata.commandLine">delete shadows</field>
-    <description>CRITICAL: Ransomware behavior detected! vssadmin used to delete backups.</description>
+    <description>CRITICAL: Ransomware behavior detected! vssadmin is used to delete backups.</description>
     <mitre>
       <id>T1490</id>
     </mitre>
@@ -57,4 +57,4 @@ Output Proof: (See python-output.png in repository)
 ## 📸 Evidence
 
 * Dashboard Overview: `dashboard-overview.png`
-* Critical Alerts: `all-alert.png`
+* Critical Alerts: `all-alerts.png.`
